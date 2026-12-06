@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Ivan Jacob Agaloos Pesigan">
-<meta name="dcterms.date" content="2026-12-04">
+<meta name="dcterms.date" content="2026-12-06">
 
 <title>lib-1970-1979-article</title>
 <style>
@@ -67,7 +67,7 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a1f5f708b2317bedfdcb51ad0cadac9b.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e429071d34ca25fe994138b172ff96e3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9c8bab29cf46f59de6cd3067d9951fb5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -96,6 +96,35 @@ div.csl-indent {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -190,7 +219,7 @@ div.csl-indent {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 4, 2026</p>
+      <p class="date">December 6, 2026</p>
     </div>
   </div>
   
@@ -217,6 +246,16 @@ Breusch, T. S., &amp; Pagan, A. R. (1979). A simple test for
 heteroscedasticity and random coefficient variation.
 <em>Econometrica</em>, <em>47</em>(5), 1287–1294. <a href="https://doi.org/10.2307/1911963">https://doi.org/10.2307/1911963</a>
 </div>
+<div id="ref-Browne-1977" class="csl-entry" role="listitem">
+Browne, M. W. (1977). The analysis of patterned correlation matrices by
+generalized least squares. <em>British Journal of Mathematical and
+Statistical Psychology</em>, <em>30</em>(1), 113–124. <a href="https://doi.org/10.1111/j.2044-8317.1977.tb00730.x">https://doi.org/10.1111/j.2044-8317.1977.tb00730.x</a>
+</div>
+<div id="ref-Browne-1973" class="csl-entry" role="listitem">
+Browne, M. W. (1973). Generalized least squares estimators in the
+analysis of covariance structures. <em>ETS Research Bulletin
+Series</em>, <em>1973</em>(1). <a href="https://doi.org/10.1002/j.2333-8504.1973.tb00197.x">https://doi.org/10.1002/j.2333-8504.1973.tb00197.x</a>
+</div>
 <div id="ref-Cronbach-Furby-1970" class="csl-entry" role="listitem">
 Cronbach, L. J., &amp; Furby, L. (1970). How we should measure
 <span>“change”</span>: Or should we? <em>Psychological Bulletin</em>,
@@ -240,14 +279,51 @@ Efron, B., &amp; Morris, C. (1975). Data analysis using <span class="nocase">Ste
 Engel, G. L. (1977). The need for a new medical model: A challenge for
 biomedicine. <em>Science</em>, <em>196</em>(4286), 129–136. <a href="https://doi.org/10.1126/science.847460">https://doi.org/10.1126/science.847460</a>
 </div>
+<div id="ref-Fleishman-1978" class="csl-entry" role="listitem">
+Fleishman, A. I. (1978). A method for simulating non-normal
+distributions. <em>Psychometrika</em>, <em>43</em>(4), 521–532. <a href="https://doi.org/10.1007/bf02293811">https://doi.org/10.1007/bf02293811</a>
+</div>
+<div id="ref-Glass-Peckham-Sanders-1972" class="csl-entry" role="listitem">
+Glass, G. V., Peckham, P. D., &amp; Sanders, J. R. (1972). Consequences
+of failure to meet assumptions underlying the fixed effects analyses of
+variance and covariance. <em>Review of Educational Research</em>,
+<em>42</em>(3), 237–288. <a href="https://doi.org/10.3102/00346543042003237">https://doi.org/10.3102/00346543042003237</a>
+</div>
 <div id="ref-Hinkley-1977" class="csl-entry" role="listitem">
 Hinkley, D. V. (1977). Jackknifing in unbalanced situations.
 <em>Technometrics</em>, <em>19</em>(3), 285–292. <a href="https://doi.org/10.1080/00401706.1977.10489550">https://doi.org/10.1080/00401706.1977.10489550</a>
+</div>
+<div id="ref-Hoerl-Kennard-1970" class="csl-entry" role="listitem">
+Hoerl, A. E., &amp; Kennard, R. W. (1970). Ridge regression:
+Applications to nonorthogonal problems. <em>Technometrics</em>,
+<em>12</em>(1), 69–82. <a href="https://doi.org/10.1080/00401706.1970.10488635">https://doi.org/10.1080/00401706.1970.10488635</a>
 </div>
 <div id="ref-Horn-Horn-Duncan-1975" class="csl-entry" role="listitem">
 Horn, S. D., Horn, R. A., &amp; Duncan, D. B. (1975). Estimating
 heteroscedastic variances in linear models. <em>Journal of the American
 Statistical Association</em>, <em>70</em>(350), 380–385. <a href="https://doi.org/10.1080/01621459.1975.10479877">https://doi.org/10.1080/01621459.1975.10479877</a>
+</div>
+<div id="ref-Joreskog-1970" class="csl-entry" role="listitem">
+Joreskog, K. G. (1970). A general method for analysis of covariance
+structures. <em>Biometrika</em>, <em>57</em>(2), 239. <a href="https://doi.org/10.2307/2334833">https://doi.org/10.2307/2334833</a>
+</div>
+<div id="ref-Magnus-Neudecker-1979" class="csl-entry" role="listitem">
+Magnus, J. R., &amp; Neudecker, H. (1979). The commutation matrix: Some
+properties and applications. <em>The Annals of Statistics</em>,
+<em>7</em>(2), 381–394. <a href="https://doi.org/10.1214/aos/1176344621">https://doi.org/10.1214/aos/1176344621</a>
+</div>
+<div id="ref-Mardia-1970" class="csl-entry" role="listitem">
+Mardia, K. V. (1970). Measures of multivariate skewness and kurtosis
+with applications. <em>Biometrika</em>, <em>57</em>(3), 519–530. <a href="https://doi.org/10.1093/biomet/57.3.519">https://doi.org/10.1093/biomet/57.3.519</a>
+</div>
+<div id="ref-Mardia-1975" class="csl-entry" role="listitem">
+Mardia, K. V. (1975). Assessment of multinormality and the robustness of
+<span>Hotelling</span>’s <span class="math inline"><em>T</em><sup>2</sup></span> test. <em>Applied
+Statistics</em>, <em>24</em>(2), 163. <a href="https://doi.org/10.2307/2346563">https://doi.org/10.2307/2346563</a>
+</div>
+<div id="ref-McDonald-1975" class="csl-entry" role="listitem">
+McDonald, R. P. (1975). Testing pattern hypotheses for correlation
+matrices. <em>Psychometrika</em>, <em>40</em>(2), 253–255. <a href="https://doi.org/10.1007/bf02291570">https://doi.org/10.1007/bf02291570</a>
 </div>
 <div id="ref-Nesselroade-Cable-1974" class="csl-entry" role="listitem">
 Nesselroade, J. R., &amp; Cable, D. G. (1974). Sometimes, it’s okay to
@@ -259,14 +335,28 @@ Osborne, R. T., &amp; Suddick, D. E. (1972). A longitudinal
 investigation of the intellectual differentiation hypothesis. <em>The
 Journal of Genetic Psychology</em>, <em>121</em>(1), 83–89. <a href="https://doi.org/10.1080/00221325.1972.10533131">https://doi.org/10.1080/00221325.1972.10533131</a>
 </div>
+<div id="ref-Pearson-Please-1975" class="csl-entry" role="listitem">
+Pearson, E. S., &amp; Please, N. W. (1975). Relation between the shape
+of population distribution and the robustness of four simple test
+statistics. <em>Biometrika</em>, <em>62</em>(2), 223–241. <a href="https://doi.org/10.1093/biomet/62.2.223">https://doi.org/10.1093/biomet/62.2.223</a>
+</div>
 <div id="ref-Rubin-1976" class="csl-entry" role="listitem">
 Rubin, D. B. (1976). Inference and missing data. <em>Biometrika</em>,
 <em>63</em>(3), 581–592. <a href="https://doi.org/10.1093/biomet/63.3.581">https://doi.org/10.1093/biomet/63.3.581</a>
+</div>
+<div id="ref-Sampson-1974" class="csl-entry" role="listitem">
+Sampson, A. R. (1974). A tale of two regressions. <em>Journal of the
+American Statistical Association</em>, <em>69</em>(347), 682–689. <a href="https://doi.org/10.1080/01621459.1974.10480189">https://doi.org/10.1080/01621459.1974.10480189</a>
 </div>
 <div id="ref-VanLoan-1978" class="csl-entry" role="listitem">
 Van Loan, C. F. (1978). Computing integrals involving the matrix
 exponential. <em>IEEE Transactions on Automatic Control</em>,
 <em>23</em>(3), 395–404. <a href="https://doi.org/10.1109/tac.1978.1101743">https://doi.org/10.1109/tac.1978.1101743</a>
+</div>
+<div id="ref-Winterbottom-1979" class="csl-entry" role="listitem">
+Winterbottom, A. (1979). A note on the derivation of
+<span>Fisher</span>’s transformation of the correlation coefficient.
+<em>The American Statistician</em>, <em>33</em>(3), 142–143. <a href="https://doi.org/10.1080/00031305.1979.10482682">https://doi.org/10.1080/00031305.1979.10482682</a>
 </div>
 </div>
 

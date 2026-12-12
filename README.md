@@ -1,7 +1,7 @@
 lib-1970-1979-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-08 20:07:51
+2026-12-12 16:59:40
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -205,6 +205,14 @@ Pearson, E. S., & Please, N. W. (1975). Relation between the shape of
 population distribution and the robustness of four simple test
 statistics. *Biometrika*, *62*(2), 223–241.
 <https://doi.org/10.1093/biomet/62.2.223>
+
+</div>
+
+<div id="ref-Phillips-1973" class="csl-entry">
+
+Phillips, P. C. B. (1973). The problem of identification in finite
+parameter continuous time models. *Journal of Econometrics*, *1*(4),
+351–362. <https://doi.org/10.1016/0304-4076(73)90021-3>
 
 </div>
 

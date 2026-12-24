@@ -1,7 +1,7 @@
 lib-1970-1979-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-18 00:23:01
+2026-12-24 01:59:23
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -16,6 +16,14 @@ Ivan Jacob Agaloos Pesigan
 
 <div id="refs" class="references csl-bib-body hanging-indent"
 data-entry-spacing="0" data-line-spacing="2">
+
+<div id="ref-Akaike-1974" class="csl-entry">
+
+Akaike, H. (1974). A new look at the statistical model identification.
+*IEEE Transactions on Automatic Control*, *19*(6), 716–723.
+<https://doi.org/10.1109/tac.1974.1100705>
+
+</div>
 
 <div id="ref-Alwin-Hauser-1975" class="csl-entry">
 
@@ -228,6 +236,13 @@ Rubin, D. B. (1976). Inference and missing data. *Biometrika*, *63*(3),
 Sampson, A. R. (1974). A tale of two regressions. *Journal of the
 American Statistical Association*, *69*(347), 682–689.
 <https://doi.org/10.1080/01621459.1974.10480189>
+
+</div>
+
+<div id="ref-Schwarz-1978" class="csl-entry">
+
+Schwarz, G. (1978). Estimating the dimension of a model. *The Annals of
+Statistics*, *6*(2), 461–464. <https://doi.org/10.1214/aos/1176344136>
 
 </div>
 
